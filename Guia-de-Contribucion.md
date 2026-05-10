@@ -37,7 +37,7 @@ Todos los commits deben estar asociados a un Issue (Ticket) del tablero de GitHu
 *(Nota: Evitar mensajes vagos como "arregla cosas" o "commit final").*
 
 ## 3. Pasos para enviar tu trabajo
-1. Asignate el Issue en el tablero de GitHub.
+1. Asignate el Issue en el tablero de GitHub (Ejemplo: un Issue con ID 12). 
 2. Actualiza tu rama principal: `git pull origin main`
 3. Crea tu rama de trabajo: `git checkout -B feat/12-mi-tarea`
 4. Realiza tus cambios en el código o documentos.
