@@ -1,6 +1,6 @@
 GLOSARIO DEL PROYECTO: S.I.G.S.M. (EQUIPO SONGBIRD)
 
---- 1. METODOLOGÍA Y GESTIÓN (GITHUB) ---
+1. METODOLOGÍA Y GESTIÓN (GITHUB)
 
 - SPRINT: Período de tiempo fijo (generalmente 1 semana) en el que el equipo completa un conjunto específico de tareas.
 - ISSUE (TICKET): Una unidad de trabajo o tarea registrada en el tablero de GitHub (ej. una funcionalidad, un error o un documento).
@@ -9,7 +9,7 @@ GLOSARIO DEL PROYECTO: S.I.G.S.M. (EQUIPO SONGBIRD)
 - COMMIT: Punto de guardado de los cambios en el código, siempre acompañado de un mensaje descriptivo siguiendo la convención acordada.
 - PULL REQUEST (PR): Solicitud formal para unir los cambios de una rama de trabajo a la rama principal, permitiendo la revisión del equipo.
 
---- 2. INFRAESTRUCTURA Y DESARROLLO (DOCKER/WEB) ---
+2. INFRAESTRUCTURA Y DESARROLLO (DOCKER/WEB)
 
 - DOCKER: Plataforma que empaqueta el software en contenedores para que funcione igual en cualquier computadora.
 - CONTENEDOR (CONTAINER): Instancia ligera y aislada donde corre un servicio específico (ej. el servidor web o la base de datos).
@@ -20,10 +20,10 @@ GLOSARIO DEL PROYECTO: S.I.G.S.M. (EQUIPO SONGBIRD)
 - REVERSE PROXY (PROXY INVERSO): Configuración de Nginx que recibe las peticiones de los usuarios y las deriva internamente al servicio correcto.
 - MARIADB: Motor de base de datos relacional donde se almacena toda la información del sistema.
 - MAESTRO-ESCLAVO: Arquitectura de base de datos donde un nodo (maestro) recibe escrituras y otro (esclavo) las replica para respaldo.
-- SSL / LET'S ENCRYPT: Protocolos de seguridad que cifran la comunicación (HTTPS). Let's Encrypt es nuestra entidad emisora gratuita.
+- SSL: Protocolos de seguridad que cifran la comunicación (HTTPS).
 - SSH (SECURE SHELL): Protocolo que nos permite conectarnos a la terminal de nuestro servidor remoto de forma segura y encriptada para realizar tareas de mantenimiento.
 
---- 3. TÉRMINOS DE NEGOCIO (S.I.G.S.M.) ---
+3. TÉRMINOS DE NEGOCIO (S.I.G.S.M.)
 
 - S.I.G.S.M.: Acrónimo de "Sistema Informático de Gestión de Servicios Médicos", nombre oficial de nuestro proyecto.
 - TRASLADO: Proceso de mover a un paciente entre centros asistenciales o domicilios, que requiere coordinación y recursos.
