@@ -1,5 +1,6 @@
 ### 🏠 General
 * [Inicio](Home)
+* [Glosario](Glosario)
 
 ### 🏗️ Arquitectura
 * [Stack Tecnológico](Stack-Tecnologico)
