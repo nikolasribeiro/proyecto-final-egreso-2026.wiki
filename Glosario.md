@@ -2,7 +2,7 @@ GLOSARIO DEL PROYECTO: S.I.G.S.M. (EQUIPO SONGBIRD)
 
 1. METODOLOGÍA Y GESTIÓN (GITHUB)
 
-- SPRINT: Período de tiempo fijo (generalmente 1 semana) en el que el equipo completa un conjunto específico de tareas.
+- SPRINT: Período de tiempo fijo (2 semana en nuestro caso) en el que el equipo completa un conjunto específico de tareas.
 - ISSUE (TICKET): Una unidad de trabajo o tarea registrada en el tablero de GitHub (ej. una funcionalidad, un error o un documento).
 - MILESTONE (HITO): Una meta importante que agrupa varios Issues, utilizada para marcar las entregas oficiales de la UTU.
 - BRANCH (RAMA): Versión paralela del código. Se usa una rama distinta para cada tarea para no romper la versión principal (main).
