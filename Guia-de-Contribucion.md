@@ -29,10 +29,10 @@ Todos los commits deben estar asociados a un Issue (Ticket) del tablero de GitHu
 * **chore**: (Chore) Tareas de mantenimiento, actualización de dependencias o configuraciones del entorno (ej. modificar el `docker-compose.yml`).
 
 ### Ejemplos de Commits válidos:
-✅ `feat(#14): Agrega vista mobile-first para escaneo de QR`
-✅ `docs(#22): Actualiza diagrama Gantt de la primera entrega`
-✅ `fix(#8): Corrige error de conexión a MariaDB en desarrollo`
-✅ `chore(#2): Añade variable de entorno para phpMyAdmin`
+- `feat(#14): Agrega vista mobile-first para escaneo de QR`
+- `docs(#22): Actualiza diagrama Gantt de la primera entrega`
+- `fix(#8): Corrige error de conexión a MariaDB en desarrollo`
+- `chore(#2): Añade variable de entorno para phpMyAdmin`
 
 *(Nota: Evitar mensajes vagos como "arregla cosas" o "commit final").*
 
