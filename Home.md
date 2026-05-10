@@ -17,8 +17,6 @@ Somos un grupo unido y juicioso que opera bajo estándares de planificación rig
 ## 📂 Organización de la Documentación
 Para facilitar la navegación, la wiki se divide en las siguientes áreas clave (accesibles también desde el menú lateral):
 
-* **[Marco Normativo](Marco-Normativo):** Todo sobre leyes uruguayas y privacidad.
-* **[Matriz de Permisos](Matriz-de-Permisos-(RBAC)):** Definición de roles y acceso a la información.
 * **[Stack Tecnológico](Stack-Tecnologico):** Tecnologías y frameworks elegidos.
 * **[Guía de Contribución](Guia-de-Contribucion):** Cómo escribimos y subimos código al proyecto.
 
