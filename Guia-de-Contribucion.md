@@ -1,4 +1,4 @@
-# Guía de Contribución - Proyecto S.I.G.S.M. (Equipo Songbird)
+# Guía de Contribución (Equipo Songbird)
 
 Para mantener el orden en el código y asegurar que todos sepamos en qué está trabajando el resto del equipo, hemos establecido las siguientes convenciones obligatorias para trabajar con Git y GitHub.
 
