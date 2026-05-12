@@ -27,7 +27,7 @@ GLOSARIO DEL PROYECTO: S.I.G.S.M. (EQUIPO SONGBIRD)
 
 - S.I.G.S.M.: Acrónimo de "Sistema Informático de Gestión de Servicios Médicos", nombre oficial de nuestro proyecto.
 - TRASLADO: Proceso de mover a un paciente entre centros asistenciales o domicilios, que requiere coordinación y recursos.
-- PACIENTE BIOLÓGICO: Término utilizado para referirse al paciente real que requiere la asistencia, diferenciándolo de registros administrativos.
+- PACIENTE BIOLÓGICO: Término utilizado para referirse a órganos que son trasladados
 - UNIDAD DE ENLACE: Oficina o rol encargado de coordinar la comunicación entre el hospital, las ambulancias y otros centros de salud.
 - SAME (Sistema de Atención Médica de Emergencias): Servicio público de emergencias médicas que suele centralizar los despachos de ambulancias.
 - HISTORIA CLÍNICA: Registro digital de los eventos médicos del paciente, que nuestro sistema debe alimentar o consultar.
