@@ -3,7 +3,7 @@
 * [Glosario](Glosario)
 
 ### 🏗️ Arquitectura
-* [Stack Tecnológico](Stack-Tecnologico)
+* [Justificacion Tecnologica](Stack-Tecnologico)
 * [Modelo de Datos (DER)](Modelo-de-Datos-DER)
 
 ### 💻 Guías de Desarrollo
