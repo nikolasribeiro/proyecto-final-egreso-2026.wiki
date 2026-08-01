@@ -19,5 +19,8 @@ Para facilitar la navegación, la wiki se divide en las siguientes áreas clave 
 
 * **[Stack Tecnológico](Stack-Tecnologico):** Tecnologías y frameworks elegidos.
 * **[Guía de Contribución](Guia-de-Contribucion):** Cómo escribimos y subimos código al proyecto.
+* **[https://drive.google.com/file/d/1cVqayEI5PmOD4hfosrmZQO-PEbv2oL3e/view?usp=drive_link](Guia-de-Configuracion):** Cómo configuramos Zabbix para Monitorear nuestro entorno. 
+
+
 
 
